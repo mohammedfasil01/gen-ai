@@ -7,8 +7,6 @@ Original file is located at
     https://colab.research.google.com/drive/1qYc-0vq0Yqpm93oELRAwZnfothH0O2sz
 """
 
-!pip install transformers torch gradio -q
-
 import gradio as gr
 import torch
 from transformers import AutoTokenizer, AutoModelForCausalLM
